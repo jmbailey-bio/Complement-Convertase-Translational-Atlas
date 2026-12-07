@@ -1,0 +1,6 @@
+cohort_id,pmid,disease,tissue_compartment,platform,design,n_case,n_control,n_total,expression_scale
+GSE93798_IgAN_Glom,28646076,IgA Nephropathy,Glomeruli,GPL22945 (Affymetrix HGU133Plus2 Brainarray),Unpaired case vs healthy living-donor control,20,22,42,log2 RMA intensity
+GSE32591_LN_Glom,22723521,Lupus Nephritis,Glomeruli,GPL14663 (Affymetrix HGU133A Entrez CDF),Unpaired case vs healthy living-donor control,32,14,46,log2 RMA intensity
+GSE32591_LN_Tub,22723521,Lupus Nephritis,Tubulointerstitium,GPL14663 (Affymetrix HGU133A Entrez CDF),Unpaired case vs healthy living-donor control,32,15,47,log2 RMA intensity
+GSE104948_AAV_Glom,29724730,ANCA-Associated Vasculitis,Glomeruli,GPL22945 (Affymetrix HGU133Plus2 Brainarray),Unpaired case vs healthy living-donor control,22,18,40,log2 RMA intensity
+GSE327102_gMG_Blood_PostVsPre_Efgartigimod,2026 GEO RNA-seq,Generalized Myasthenia Gravis (Post vs Pre FcRn blockade),Peripheral blood,GPL24676 (Illumina NovaSeq 6000 RNA-seq),Paired longitudinal Post- vs Pre-efgartigimod (10 patients),10,10,20,log2(CPM + 1)

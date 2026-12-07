@@ -1,0 +1,12 @@
+pdb_id,release_date,method,resolution_angstrom,title,polymer_chains
+9TE1,2026-10-28,ELECTRON MICROSCOPY,2.97,Structure of C5-CVFBb (Composite),A(658:20..677); C(998:679..1676); B(625:23..647); D(234:736..969); E(370:1273..1642); J(211:260..470)
+9TE4,2026-10-28,ELECTRON MICROSCOPY,3.48,Cryo-EM structure of C5*-CVFBb (state 2.1),A(655:20..676); B(172:762..933); C(625:23..647); D(234:736..969); E(372:1271..1642); J(215:260..474)
+9TE7,2026-10-28,ELECTRON MICROSCOPY,3.48,Cryo-EM structure of C5-CVFBb (state 1.2),A(658:20..677); C(999:678..1676); B(626:23..648); D(234:736..969); E(371:1272..1642); J(505:260..764)
+9TE2,2026-10-28,ELECTRON MICROSCOPY,3.89,Cryo-EM structure of C5*-CVFBb (state 2.3),A(657:20..676); C(172:762..933); B(626:23..648); D(234:736..969); E(373:1270..1642); J(505:260..764)
+11MG,2026-06-17,ELECTRON MICROSCOPY,2.88,"Cryo-EM Structure of Human C3 Pro-Convertase bound to the Compstatin Analog Cp60, TED Conformation 1",A(642:1..642); B(903:730..1641); C(12:2..16); D(715:10..739)
+9U62,2026-01-14,ELECTRON MICROSCOPY,2.7,AP pathways C3 convertase C3bBbP and C3 complex,D(970:672..1657); B(505:260..764); P(127:313..453); E(1474:23..1663); C(632:23..663)
+9Y6C,2025-12-24,X-RAY DIFFRACTION,2.0,X-ray structure analysis of human Complement Component 5 TE domain in complex with the peptide Ra30303,A(312:982..1305); B(11:2..14)
+6RAV,2019-04-17,X-RAY DIFFRACTION,1.7,"Complement factor B protease domain in complex with the reversible inhibitor 4-((2S,4S)-4-ethoxy-1-((5-methoxy-7-methyl-1H-indol-4-yl)methyl)piperidin-2-yl)benzoic acid",AAA(287:1..250); BBB(275:1..250)
+6QSW,2019-03-27,X-RAY DIFFRACTION,1.64,"Complement factor B protease domain in complex with the reversible inhibitor N-(2-bromo-4-methylnaphthalen-1-yl)-4,5-dihydro-1H-imidazol-2-amine.",AAA(264:-1..250); BBB(269:-1..250); CCC(263:-1..250)
+6T8U,2020-03-04,X-RAY DIFFRACTION,2.84,"Complement factor B in complex with 5-Bromo-3-chloro-N-(4,5-dihydro-1H-imidazol-2-yl)-7-methyl-1H-indol-4-amine",AAA(270:1..262); BBB(265:1..262); CCC(266:1..262)
+5I5K,2016-03-16,X-RAY DIFFRACTION,4.2,Structure of complement C5 in complex with eculizumab,B(1634:20..1676); H(221:1..221); L(213:1..213); A(1632:20..1676); X(221:1..221); Y(213:1..213)

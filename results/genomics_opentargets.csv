@@ -1,0 +1,43 @@
+gene_symbol,ensembl_id,disease_id,disease_name,ot_disease_label,overall_score,genetic_association,genetic_literature,clinical_score,known_drug,literature,rna_expression,animal_model
+CFB,ENSG00000243649,MONDO_0005342,IgA nephropathy,IgA glomerulonephritis,0.5155,0.0,0.0,0.8111,0.0,0.7368,0.0,0.0
+CFB,ENSG00000243649,MONDO_0005556,Lupus nephritis,lupus nephritis,0.0847,0.0,0.0,0.1216,0.0,0.3532,0.0,0.0
+CFB,ENSG00000243649,MONDO_0018013,C3 glomerulopathy,complement 3 glomerulopathy,0.546,0.0,0.7599,0.5458,0.0,0.0814,0.0,0.0
+CFB,ENSG00000243649,MONDO_0016244,Atypical hemolytic uremic syndrome,atypical hemolytic-uremic syndrome,0.7051,0.876,0.6957,0.5792,0.0,0.2616,0.0,0.0
+CFB,ENSG00000243649,MONDO_0009688,Myasthenia gravis,myasthenia gravis,0.26,0.0,0.0,0.4256,0.0,0.0438,0.0,0.0
+CFB,ENSG00000243649,MONDO_0100244,Paroxysmal nocturnal hemoglobinuria,paroxysmal nocturnal hemoglobinuria,0.5606,0.0,0.0,0.9181,0.0,0.0799,0.0,0.0
+CFB,ENSG00000243649,MONDO_0007915,Systemic lupus erythematosus,systemic lupus erythematosus,0.0217,0.0,0.0,0.0,0.0,0.1693,0.035,0.0
+CFD,ENSG00000197766,MONDO_0005342,IgA nephropathy,IgA glomerulonephritis,0.0026,0.0,0.0,0.0,0.0,0.0213,0.0,0.0
+CFD,ENSG00000197766,MONDO_0005556,Lupus nephritis,lupus nephritis,0.0378,0.0,0.0,0.0,0.0,0.3106,0.0,0.0
+CFD,ENSG00000197766,MONDO_0018013,C3 glomerulopathy,complement 3 glomerulopathy,0.0973,0.0,0.0,0.1587,0.0,0.0274,0.0,0.0
+CFD,ENSG00000197766,MONDO_0016244,Atypical hemolytic uremic syndrome,atypical hemolytic-uremic syndrome,0.0042,0.0,0.0,0.0,0.0,0.0348,0.0,0.0
+CFD,ENSG00000197766,MONDO_0009688,Myasthenia gravis,myasthenia gravis,0.0222,0.0,0.0,0.0,0.0,0.1824,0.0,0.0
+CFD,ENSG00000197766,MONDO_0100244,Paroxysmal nocturnal hemoglobinuria,paroxysmal nocturnal hemoglobinuria,0.5318,0.0,0.0,0.8693,0.0,0.1085,0.0,0.0
+CFD,ENSG00000197766,MONDO_0007915,Systemic lupus erythematosus,systemic lupus erythematosus,0.0196,0.0,0.0,0.0,0.0,0.1614,0.0,0.0
+C3,ENSG00000125730,MONDO_0005342,IgA nephropathy,IgA glomerulonephritis,0.1417,0.0,0.0,0.1216,0.0,0.9469,0.0,0.6001
+C3,ENSG00000125730,MONDO_0005556,Lupus nephritis,lupus nephritis,0.0898,0.0,0.0,0.1216,0.0,0.5226,0.0,0.0
+C3,ENSG00000125730,MONDO_0018013,C3 glomerulopathy,complement 3 glomerulopathy,0.5956,0.0,0.7599,0.7741,0.0,0.2683,0.0,0.5521
+C3,ENSG00000125730,MONDO_0016244,Atypical hemolytic uremic syndrome,atypical hemolytic-uremic syndrome,0.5938,0.8116,0.6079,0.0,0.0,0.1417,0.0,0.5141
+C3,ENSG00000125730,MONDO_0009688,Myasthenia gravis,myasthenia gravis,0.0881,0.0,0.0,0.0,0.0,0.7249,0.0,0.0
+C3,ENSG00000125730,MONDO_0100244,Paroxysmal nocturnal hemoglobinuria,paroxysmal nocturnal hemoglobinuria,0.5692,0.0,0.0,0.9076,0.0,0.3711,0.0,0.4105
+C3,ENSG00000125730,MONDO_0007915,Systemic lupus erythematosus,systemic lupus erythematosus,0.3022,0.4404,0.0,0.0,0.0,0.9581,0.0,0.3947
+C5,ENSG00000106804,MONDO_0005342,IgA nephropathy,IgA glomerulonephritis,0.3443,0.0,0.0,0.5495,0.0,0.3379,0.0,0.0
+C5,ENSG00000106804,MONDO_0005556,Lupus nephritis,lupus nephritis,0.0814,0.0,0.0,0.1216,0.0,0.2461,0.0,0.0
+C5,ENSG00000106804,MONDO_0018013,C3 glomerulopathy,complement 3 glomerulopathy,0.0226,0.0,0.0,0.0,0.0,0.1857,0.0,0.0
+C5,ENSG00000106804,MONDO_0016244,Atypical hemolytic uremic syndrome,atypical hemolytic-uremic syndrome,0.5442,0.0,0.0,0.885,0.0,0.2036,0.0,0.0
+C5,ENSG00000106804,MONDO_0009688,Myasthenia gravis,myasthenia gravis,0.586,0.0,0.0,0.9253,0.0,0.7747,0.0,0.0
+C5,ENSG00000106804,MONDO_0100244,Paroxysmal nocturnal hemoglobinuria,paroxysmal nocturnal hemoglobinuria,0.6098,0.0,0.0,0.9823,0.0,0.4151,0.0,0.0
+C5,ENSG00000106804,MONDO_0007915,Systemic lupus erythematosus,systemic lupus erythematosus,0.0568,0.0,0.0,0.0,0.0,0.4674,0.0,0.0
+CFH,ENSG00000000971,MONDO_0005342,IgA nephropathy,IgA glomerulonephritis,0.4124,0.6389,0.0,0.0,0.0,0.3006,0.0,0.6574
+CFH,ENSG00000000971,MONDO_0005556,Lupus nephritis,lupus nephritis,0.0576,0.0,0.0,0.0,0.0,0.474,0.0,0.0
+CFH,ENSG00000000971,MONDO_0018013,C3 glomerulopathy,complement 3 glomerulopathy,0.5017,0.1945,0.7599,0.0,0.0,0.3144,0.0,0.5722
+CFH,ENSG00000000971,MONDO_0016244,Atypical hemolytic uremic syndrome,atypical hemolytic-uremic syndrome,0.7291,0.9166,0.7836,0.0,0.0,0.3966,0.0,0.4109
+CFH,ENSG00000000971,MONDO_0009688,Myasthenia gravis,myasthenia gravis,0.0515,0.0,0.0,0.0,0.0,0.0182,0.0,0.419
+CFH,ENSG00000000971,MONDO_0100244,Paroxysmal nocturnal hemoglobinuria,paroxysmal nocturnal hemoglobinuria,0.0494,0.0,0.0,0.0,0.0,0.2344,0.0,0.3474
+CFH,ENSG00000000971,MONDO_0007915,Systemic lupus erythematosus,systemic lupus erythematosus,0.3881,0.5924,0.0,0.0,0.0,0.7491,0.0,0.3817
+C5AR1,ENSG00000197405,MONDO_0005342,IgA nephropathy,IgA glomerulonephritis,0.1235,0.0,0.0,0.152,0.0,0.8258,0.0,0.0
+C5AR1,ENSG00000197405,MONDO_0005556,Lupus nephritis,lupus nephritis,0.0526,0.0,0.0,0.0,0.0,0.4323,0.0,0.0
+C5AR1,ENSG00000197405,MONDO_0018013,C3 glomerulopathy,complement 3 glomerulopathy,0.0065,0.0,0.0,0.0,0.0,0.0532,0.0,0.0
+C5AR1,ENSG00000197405,MONDO_0016244,Atypical hemolytic uremic syndrome,atypical hemolytic-uremic syndrome,0.079,0.0,0.0,0.1216,0.0,0.1661,0.0,0.0
+C5AR1,ENSG00000197405,MONDO_0009688,Myasthenia gravis,myasthenia gravis,0.0084,0.0,0.0,0.0,0.0,0.0695,0.0,0.0
+C5AR1,ENSG00000197405,MONDO_0100244,Paroxysmal nocturnal hemoglobinuria,paroxysmal nocturnal hemoglobinuria,0.0088,0.0,0.0,0.0,0.0,0.0723,0.0,0.0
+C5AR1,ENSG00000197405,MONDO_0007915,Systemic lupus erythematosus,systemic lupus erythematosus,0.0399,0.0,0.0,0.0,0.0,0.3279,0.0,0.0

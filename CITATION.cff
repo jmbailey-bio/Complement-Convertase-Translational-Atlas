@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (9TE1/9TE7/11MG/9U62), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design"
+message: "If you use this software, data, or preprint, please cite it as below."
+type: software
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: jacob.michael.bailey@gmail.com
+repository-code: "https://github.com/jmbailey-bio/Complement-Convertase-Translational-Atlas"
+doi: "10.5281/zenodo.24915213"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - complement convertase
+  - Factor B
+  - iptacopan
+  - cryo-EM
+  - Shrake-Rupley SASA
+  - OpenFDA FAERS
+  - autoimmune glomerulonephritis
+  - RDKit

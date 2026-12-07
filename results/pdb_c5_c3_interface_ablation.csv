@@ -1,0 +1,210 @@
+interface_group,pdb_id,ablation_contrast,chain_id,resnum,resname,sasa_isolated_A2,sasa_complex_A2,delta_sasa_buried_A2,pct_buried,annotation
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,880,SER,39.958,35.514,4.444,11.12,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,880,SER,40.457,40.457,0.0,0.0,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,880,SER,17.093,17.093,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,880,SER,14.67,13.331,1.339,9.13,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,881,SER,20.769,20.769,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,881,SER,18.463,18.463,0.0,0.0,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,881,SER,30.827,30.157,0.67,2.17,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,881,SER,50.382,43.016,7.366,14.62,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,882,LYS,122.866,70.732,52.134,42.43,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,882,LYS,120.588,61.405,59.183,49.08,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,882,LYS,146.465,108.16,38.305,26.15,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,882,LYS,157.704,130.532,27.172,17.23,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,883,CYS,55.954,24.526,31.428,56.17,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,883,CYS,57.62,29.993,27.626,47.95,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,883,CYS,33.576,5.357,28.219,84.04,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,883,CYS,41.042,18.592,22.45,54.7,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,884,VAL,101.367,42.495,58.872,58.08,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,884,VAL,97.75,44.916,52.834,54.05,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,884,VAL,91.769,91.769,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,884,VAL,81.396,81.396,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,885,ARG,186.071,27.042,159.029,85.47,R885H/R885C eculizumab resistance locus
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,885,ARG,187.197,30.517,156.68,83.7,R885H/R885C eculizumab resistance locus [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,885,ARG,173.912,100.108,73.804,42.44,R885H/R885C eculizumab resistance locus
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,885,ARG,171.789,102.94,68.848,40.08,R885H/R885C eculizumab resistance locus
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,886,GLN,53.711,38.956,14.755,27.47,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,886,GLN,55.89,45.408,10.482,18.75,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,886,GLN,56.801,56.801,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,886,GLN,68.694,68.694,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,887,LYS,144.36,48.935,95.424,66.1,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,887,LYS,140.671,54.887,85.784,60.98,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,887,LYS,91.943,91.943,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,887,LYS,99.175,99.175,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,888,VAL,19.868,15.85,4.018,20.22,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,888,VAL,19.028,14.341,4.688,24.64,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,888,VAL,0.755,0.755,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,888,VAL,3.019,3.019,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,889,GLU,107.737,84.969,22.769,21.13,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,889,GLU,106.983,86.893,20.09,18.78,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,889,GLU,109.431,109.431,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,889,GLU,93.955,93.955,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,890,GLY,25.242,25.242,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,890,GLY,19.786,19.786,0.0,0.0,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,890,GLY,21.139,21.139,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,890,GLY,25.544,25.544,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,891,SER,60.803,60.803,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,891,SER,53.936,53.936,0.0,0.0,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,891,SER,64.236,64.236,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,891,SER,53.862,53.862,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,892,SER,32.751,32.751,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,892,SER,33.676,33.676,0.0,0.0,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,892,SER,35.429,35.429,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,892,SER,31.774,31.774,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,893,SER,34.562,34.562,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,5I5K_Copy2,C5 copy 2 (A) isolated vs C5+Eculizumab Fab (X+Y),A,893,SER,29.875,29.875,0.0,0.0,C5 MG7 eculizumab-loop flanking residue [ASU copy 2 sensitivity]
+C5_MG7_Eculizumab_R885_Locus,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,893,SER,36.176,36.176,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_MG7_Eculizumab_R885_Locus,9TE4,C5* (A+B) isolated vs C5*-CVFBb state 2.1,B,893,SER,14.733,14.733,0.0,0.0,C5 MG7 eculizumab-loop flanking residue
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1213,LYS,78.585,60.663,17.922,22.81,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1213,LYS,80.579,80.579,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1213,LYS,86.431,86.431,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1214,ARG,158.674,113.081,45.593,28.73,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1214,ARG,162.843,162.843,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1214,ARG,162.706,162.706,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1215,GLU,38.925,26.117,12.809,32.91,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1215,GLU,37.671,37.671,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1215,GLU,47.727,47.727,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1216,ALA,33.494,0.0,33.494,100.0,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1216,ALA,17.667,17.667,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1216,ALA,26.043,26.043,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1217,LEU,30.945,0.0,30.945,100.0,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1217,LEU,6.038,6.038,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1217,LEU,48.305,48.305,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1218,VAL,77.886,0.0,77.886,100.0,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1218,VAL,63.323,63.323,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1218,VAL,69.156,69.156,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1219,LYS,119.589,33.721,85.868,71.8,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1219,LYS,83.176,83.176,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1219,LYS,80.97,80.97,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1220,GLY,39.109,21.461,17.648,45.13,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1220,GLY,57.153,57.153,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1220,GLY,42.027,42.027,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1221,ASN,156.522,145.711,10.811,6.91,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1221,ASN,151.464,151.464,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1221,ASN,156.092,156.092,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1223,PRO,45.423,37.875,7.548,16.62,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1223,PRO,40.236,40.236,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1223,PRO,63.123,63.123,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1225,TYR,39.288,15.073,24.215,61.63,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1225,TYR,38.619,38.619,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1225,TYR,50.95,50.95,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1226,ARG,35.542,19.821,15.72,44.23,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1226,ARG,30.757,30.757,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1226,ARG,25.289,25.289,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1227,PHE,27.172,0.0,27.172,100.0,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1227,PHE,3.774,3.774,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1227,PHE,6.038,6.038,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1229,LYS,23.569,14.113,9.456,40.12,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1229,LYS,7.32,7.32,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1229,LYS,13.372,13.372,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1231,ASN,69.579,68.24,1.339,1.92,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1231,ASN,32.824,32.824,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1231,ASN,27.604,27.604,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1233,GLN,113.067,13.09,99.977,88.42,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1233,GLN,60.919,60.919,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1233,GLN,143.954,143.954,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1234,HIS,148.077,124.095,23.982,16.2,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1234,HIS,145.755,145.755,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1234,HIS,72.144,72.144,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1236,ASP,58.879,58.879,0.0,0.0,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1236,ASP,53.085,53.085,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1236,ASP,94.142,94.142,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1237,SER,93.312,70.351,22.961,24.61,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1237,SER,89.259,89.259,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1237,SER,120.887,120.887,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1238,SER,60.633,57.955,2.679,4.42,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1238,SER,59.451,59.451,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1238,SER,38.853,38.853,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1239,VAL,114.335,66.03,48.305,42.25,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1239,VAL,76.3,76.3,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1239,VAL,56.743,56.743,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1240,PRO,44.816,15.51,29.306,65.39,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1240,PRO,38.981,38.981,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1240,PRO,81.739,81.739,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1241,ASN,152.167,127.963,24.204,15.91,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1241,ASN,146.99,146.99,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1241,ASN,116.236,116.236,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1242,THR,89.253,76.664,12.59,14.11,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1242,THR,108.183,108.183,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1242,THR,74.458,74.458,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1243,GLY,13.421,12.737,0.683,5.09,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1243,GLY,14.76,14.76,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1243,GLY,20.228,20.228,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1247,MET,9.107,8.302,0.804,8.83,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1247,MET,9.354,9.354,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1247,MET,19.679,19.679,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1266,TYR,32.214,29.28,2.934,9.11,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1266,TYR,35.147,35.147,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1266,TYR,36.841,36.841,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1273,TRP,23.07,0.0,23.07,100.0,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1273,TRP,21.574,21.574,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1273,TRP,26.317,26.317,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1276,GLU,118.597,72.964,45.633,38.48,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1276,GLU,33.579,33.579,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1276,GLU,31.315,31.315,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C5_TED_Zilucoplan_Ra30303_Epitope,9Y6C,C5 TED isolated vs C5 TED+Ra30303 peptide,A,1277,GLU,41.774,12.054,29.72,71.15,Zilucoplan-class Ra30303 TED contact (<=4.5 A)
+C5_TED_Zilucoplan_Ra30303_Epitope,9TE1,C5 (A+C) isolated vs C5-CVFBb (A+C+B+D+E+J),C,1277,GLU,31.985,31.985,0.0,0.0,Same TED epitope in 2026 C5-CVFBb convertase
+C5_TED_Zilucoplan_Ra30303_Epitope,5I5K,C5 isolated vs C5+Eculizumab Fab (H+L),B,1277,GLU,38.925,38.925,0.0,0.0,Same TED epitope in C5-Eculizumab (orthogonality test)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,345,GLY,34.408,0.0,34.408,100.0,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,367,GLY,47.058,8.876,38.182,81.14,Convertase C3b MG4/MG5 face (11MG A:345 -> 9U62 E:367)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,367,GLY,36.332,0.67,35.662,98.16,Substrate C3 MG4/MG5 face (11MG A:345 -> 9U62 C:367)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,346,MET,9.727,1.424,8.302,85.36,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,368,MET,14.255,14.255,0.0,0.0,Convertase C3b MG4/MG5 face (11MG A:346 -> 9U62 E:368)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,368,MET,11.547,2.849,8.698,75.33,Substrate C3 MG4/MG5 face (11MG A:346 -> 9U62 C:368)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,347,PRO,46.115,10.641,35.474,76.93,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,369,PRO,55.842,13.575,42.267,75.69,Convertase C3b MG4/MG5 face (11MG A:347 -> 9U62 E:369)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,369,PRO,72.765,26.724,46.041,63.27,Substrate C3 MG4/MG5 face (11MG A:347 -> 9U62 C:369)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,375,VAL,28.681,17.36,11.322,39.47,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,397,VAL,91.741,51.739,40.003,43.6,Convertase C3b MG4/MG5 face (11MG A:375 -> 9U62 E:397)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,397,VAL,69.183,36.728,32.455,46.91,Substrate C3 MG4/MG5 face (11MG A:375 -> 9U62 C:397)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,388,SER,53.928,24.6,29.328,54.38,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,410,SER,83.806,19.448,64.358,76.79,Convertase C3b MG4/MG5 face (11MG A:388 -> 9U62 E:410)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,410,SER,78.86,22.38,56.48,71.62,Substrate C3 MG4/MG5 face (11MG A:388 -> 9U62 C:410)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,390,ASN,133.88,50.551,83.329,62.24,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,412,ASN,132.518,52.972,79.545,60.03,Convertase C3b MG4/MG5 face (11MG A:390 -> 9U62 E:412)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,412,ASN,135.479,56.491,78.988,58.3,Substrate C3 MG4/MG5 face (11MG A:390 -> 9U62 C:412)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,391,THR,18.592,5.113,13.478,72.5,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,413,THR,14.903,2.179,12.724,85.38,Convertase C3b MG4/MG5 face (11MG A:391 -> 9U62 E:413)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,413,THR,16.426,2.193,14.233,86.65,Substrate C3 MG4/MG5 face (11MG A:391 -> 9U62 C:413)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,392,HIS,148.715,117.87,30.845,20.74,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,414,HIS,127.808,97.534,30.275,23.69,Convertase C3b MG4/MG5 face (11MG A:392 -> 9U62 E:414)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,414,HIS,115.448,87.836,27.612,23.92,Substrate C3 MG4/MG5 face (11MG A:392 -> 9U62 C:414)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,393,PRO,93.28,73.656,19.624,21.04,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,415,PRO,120.196,73.401,46.796,38.93,Convertase C3b MG4/MG5 face (11MG A:393 -> 9U62 E:415)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,415,PRO,93.121,44.816,48.305,51.87,Substrate C3 MG4/MG5 face (11MG A:393 -> 9U62 C:415)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,454,LEU,40.003,10.567,29.436,73.58,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,476,LEU,52.834,10.567,42.267,80.0,Convertase C3b MG4/MG5 face (11MG A:454 -> 9U62 E:476)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,476,LEU,54.343,3.774,50.569,93.06,Substrate C3 MG4/MG5 face (11MG A:454 -> 9U62 C:476)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,455,LEU,34.419,0.755,33.664,97.81,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,477,LEU,18.251,18.251,0.0,0.0,Convertase C3b MG4/MG5 face (11MG A:455 -> 9U62 E:477)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,477,LEU,13.649,9.631,4.018,29.44,Substrate C3 MG4/MG5 face (11MG A:455 -> 9U62 C:477)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,456,ARG,71.171,29.96,41.211,57.9,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,478,ARG,115.485,62.642,52.843,45.76,Convertase C3b MG4/MG5 face (11MG A:456 -> 9U62 E:478)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,478,ARG,71.443,39.303,32.141,44.99,Substrate C3 MG4/MG5 face (11MG A:456 -> 9U62 C:478)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,457,MET,40.738,8.368,32.369,79.46,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,479,MET,8.854,8.854,0.0,0.0,Convertase C3b MG4/MG5 face (11MG A:457 -> 9U62 E:479)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,479,MET,32.21,32.21,0.0,0.0,Substrate C3 MG4/MG5 face (11MG A:457 -> 9U62 C:479)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,458,ASP,84.167,84.167,0.0,0.0,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,480,ASP,74.828,74.828,0.0,0.0,Convertase C3b MG4/MG5 face (11MG A:458 -> 9U62 E:480)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,480,ASP,100.483,100.483,0.0,0.0,Substrate C3 MG4/MG5 face (11MG A:458 -> 9U62 C:480)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,459,ARG,213.539,151.736,61.803,28.94,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,481,ARG,138.599,129.684,8.915,6.43,Convertase C3b MG4/MG5 face (11MG A:459 -> 9U62 E:481)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,481,ARG,153.471,118.256,35.215,22.95,Substrate C3 MG4/MG5 face (11MG A:459 -> 9U62 C:481)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,462,GLU,43.891,18.081,25.81,58.8,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,484,GLU,22.099,22.099,0.0,0.0,Convertase C3b MG4/MG5 face (11MG A:462 -> 9U62 E:484)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,484,GLU,21.355,21.355,0.0,0.0,Substrate C3 MG4/MG5 face (11MG A:462 -> 9U62 C:484)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,486,ARG,19.174,16.44,2.734,14.26,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,508,ARG,3.433,3.433,0.0,0.0,Convertase C3b MG4/MG5 face (11MG A:486 -> 9U62 E:508)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,508,ARG,0.0,0.0,0.0,0.0,Substrate C3 MG4/MG5 face (11MG A:486 -> 9U62 C:508)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,489,GLY,63.86,44.843,19.017,29.78,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,511,GLY,45.741,14.755,30.986,67.74,Convertase C3b MG4/MG5 face (11MG A:489 -> 9U62 E:511)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,511,GLY,59.219,38.034,21.185,35.77,Substrate C3 MG4/MG5 face (11MG A:489 -> 9U62 C:511)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,490,GLN,78.669,73.226,5.442,6.92,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,512,GLN,78.723,10.241,68.483,86.99,Convertase C3b MG4/MG5 face (11MG A:490 -> 9U62 E:512)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,512,GLN,71.065,6.154,64.911,91.34,Substrate C3 MG4/MG5 face (11MG A:490 -> 9U62 C:512)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,491,ASP,109.126,15.328,93.797,85.95,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,513,ASP,79.128,17.763,61.365,77.55,Convertase C3b MG4/MG5 face (11MG A:491 -> 9U62 E:513)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,513,ASP,66.639,50.015,16.624,24.95,Substrate C3 MG4/MG5 face (11MG A:491 -> 9U62 C:513)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,11MG,C3b (A+B) isolated vs C3b+Cp60 compstatin,A,492,LEU,87.349,63.951,23.398,26.79,"Cp60 compstatin contact (<=4.5 A, mature C3b numbering)"
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_C3b_E,Convertase C3b (E) isolated vs C3b+substrate C3 (C+D),E,514,LEU,95.641,10.567,85.074,88.95,Convertase C3b MG4/MG5 face (11MG A:492 -> 9U62 E:514)
+C3b_MG4_MG5_Compstatin_Cp60_Interface,9U62_SubC3_C,Substrate C3 (C+D) isolated vs substrate C3+convertase C3b (E),C,514,LEU,96.978,13.144,83.833,86.45,Substrate C3 MG4/MG5 face (11MG A:492 -> 9U62 C:514)

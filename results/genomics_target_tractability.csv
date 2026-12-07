@@ -1,0 +1,7 @@
+gene_symbol,ensembl_id,approved_name,total_associated_diseases,lof_oe,lof_oe_upper_loeuf,lof_pli,mis_oe,mis_z,sm_tractability,ab_tractability,other_clinical_modalities
+CFB,ENSG00000243649,complement factor B,647,0.6068,0.7537,0.0,0.8033,2.5986,Advanced Clinical; Structure with Ligand; High-Quality Ligand; High-Quality Pocket,UniProt loc high conf; GO CC high conf; UniProt SigP or TMHMM,
+CFD,ENSG00000197766,complement factor D,444,1.1388,1.6015,0.0,1.3959,-3.3058,Advanced Clinical; Structure with Ligand; High-Quality Ligand; High-Quality Pocket,Advanced Clinical; UniProt loc high conf; GO CC high conf; UniProt SigP or TMHMM,
+C3,ENSG00000125730,complement C3,2397,0.4667,0.5524,0.0,0.7754,4.4634,Structure with Ligand; High-Quality Pocket,UniProt loc high conf; GO CC high conf; UniProt SigP or TMHMM,Approved Drug
+C5,ENSG00000106804,complement C5,797,0.6399,0.7363,0.0,0.8631,2.5909,Structure with Ligand; High-Quality Ligand; Med-Quality Pocket,Approved Drug; UniProt loc high conf; GO CC high conf; UniProt SigP or TMHMM,Approved Drug
+CFH,ENSG00000000971,complement factor H,1987,0.3597,0.4522,0.9996,0.9212,1.3002,Structure with Ligand,GO CC high conf; UniProt loc med conf; UniProt SigP or TMHMM,
+C5AR1,ENSG00000197405,complement C5a receptor 1,675,1.6495,3.7748,0.0083,0.9038,0.8827,Approved Drug; Structure with Ligand; High-Quality Ligand; Druggable Family,Advanced Clinical; UniProt loc high conf; GO CC high conf; UniProt SigP or TMHMM,

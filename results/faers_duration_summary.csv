@@ -1,0 +1,9 @@
+n_records,n_with_dates,n_stop_date,n_receipt_date_fallback,median_days,iqr_q25_days,iqr_q75_days,formatted_label,drug_cohort,sample_scope
+809,350,85,265,147.5,42.2,261.2,median start-to-stop/receipt duration 147.5 days (IQR 42.2–261.2; n = 350/809 with dates),iptacopan (FABHALTA),Complete FAERS cohort
+310,85,27,58,105.0,48.0,271.0,median start-to-stop/receipt duration 105.0 days (IQR 48.0–271.0; n = 85/310 with dates),danicopan (VOYDEYA),Complete FAERS cohort
+977,569,86,483,301.0,105.0,618.0,median start-to-stop/receipt duration 301.0 days (IQR 105.0–618.0; n = 569/977 with dates),pegcetacoplan_sys (EMPAVELI),Strict systemic stratum
+802,349,184,165,90.0,0.0,241.0,median start-to-stop/receipt duration 90.0 days (IQR 0.0–241.0; n = 349/802 with dates),pegcetacoplan_oph (SYFOVRE),Strict ophthalmic stratum
+121,57,31,26,63.0,13.0,237.0,median start-to-stop/receipt duration 63.0 days (IQR 13.0–237.0; n = 57/121 with dates),crovalimab (PIASKY),Complete FAERS cohort
+977,476,85,391,189.0,89.0,379.2,median start-to-stop/receipt duration 189.0 days (IQR 89.0–379.2; n = 476/977 with dates),zilucoplan (ZILBRYSQ),Complete FAERS cohort
+1000,227,20,207,222.0,101.5,561.0,median start-to-stop/receipt duration 222.0 days (IQR 101.5–561.0; n = 227/1000 with dates),"ravulizumab (ULTOMIRIS, 2024–2026 sample)",Contemporary 2024–2026 sample
+1000,206,37,169,387.5,96.5,1497.5,median start-to-stop/receipt duration 387.5 days (IQR 96.5–1497.5; n = 206/1000 with dates),"eculizumab (SOLIRIS, 2024–2026 sample)",Contemporary 2024–2026 sample

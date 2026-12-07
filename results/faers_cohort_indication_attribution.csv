@@ -1,0 +1,64 @@
+drug_cohort,sample_scope,n_reports,indication_group,drug_entry_level_n,drug_entry_level_pct,report_level_n,report_level_pct,delta_report_minus_entry
+iptacopan (FABHALTA),Complete FAERS cohort,809,PNH,404,49.94,427,52.78,23
+iptacopan (FABHALTA),Complete FAERS cohort,809,gMG,0,0.0,2,0.25,2
+iptacopan (FABHALTA),Complete FAERS cohort,809,C3G_ICMPGN,76,9.39,84,10.38,8
+iptacopan (FABHALTA),Complete FAERS cohort,809,IgAN,101,12.48,125,15.45,24
+iptacopan (FABHALTA),Complete FAERS cohort,809,aHUS_TMA,4,0.49,5,0.62,1
+iptacopan (FABHALTA),Complete FAERS cohort,809,NMOSD,0,0.0,0,0.0,0
+iptacopan (FABHALTA),Complete FAERS cohort,809,GA_AMD_Ophthalmic,0,0.0,0,0.0,0
+danicopan (VOYDEYA),Complete FAERS cohort,310,PNH,192,61.94,240,77.42,48
+danicopan (VOYDEYA),Complete FAERS cohort,310,gMG,0,0.0,0,0.0,0
+danicopan (VOYDEYA),Complete FAERS cohort,310,C3G_ICMPGN,0,0.0,1,0.32,1
+danicopan (VOYDEYA),Complete FAERS cohort,310,IgAN,0,0.0,0,0.0,0
+danicopan (VOYDEYA),Complete FAERS cohort,310,aHUS_TMA,0,0.0,0,0.0,0
+danicopan (VOYDEYA),Complete FAERS cohort,310,NMOSD,0,0.0,0,0.0,0
+danicopan (VOYDEYA),Complete FAERS cohort,310,GA_AMD_Ophthalmic,0,0.0,0,0.0,0
+pegcetacoplan_all (unstratified),Complete FAERS cohort,1903,PNH,661,34.73,681,35.79,20
+pegcetacoplan_all (unstratified),Complete FAERS cohort,1903,gMG,0,0.0,0,0.0,0
+pegcetacoplan_all (unstratified),Complete FAERS cohort,1903,C3G_ICMPGN,150,7.88,152,7.99,2
+pegcetacoplan_all (unstratified),Complete FAERS cohort,1903,IgAN,2,0.11,2,0.11,0
+pegcetacoplan_all (unstratified),Complete FAERS cohort,1903,aHUS_TMA,7,0.37,8,0.42,1
+pegcetacoplan_all (unstratified),Complete FAERS cohort,1903,NMOSD,0,0.0,0,0.0,0
+pegcetacoplan_all (unstratified),Complete FAERS cohort,1903,GA_AMD_Ophthalmic,514,27.01,524,27.54,10
+pegcetacoplan_sys (EMPAVELI/SC/PNH-C3G),Strict route/indication/product stratum,977,PNH,661,67.66,674,68.99,13
+pegcetacoplan_sys (EMPAVELI/SC/PNH-C3G),Strict route/indication/product stratum,977,gMG,0,0.0,0,0.0,0
+pegcetacoplan_sys (EMPAVELI/SC/PNH-C3G),Strict route/indication/product stratum,977,C3G_ICMPGN,150,15.35,151,15.46,1
+pegcetacoplan_sys (EMPAVELI/SC/PNH-C3G),Strict route/indication/product stratum,977,IgAN,0,0.0,0,0.0,0
+pegcetacoplan_sys (EMPAVELI/SC/PNH-C3G),Strict route/indication/product stratum,977,aHUS_TMA,7,0.72,8,0.82,1
+pegcetacoplan_sys (EMPAVELI/SC/PNH-C3G),Strict route/indication/product stratum,977,NMOSD,0,0.0,0,0.0,0
+pegcetacoplan_sys (EMPAVELI/SC/PNH-C3G),Strict route/indication/product stratum,977,GA_AMD_Ophthalmic,0,0.0,0,0.0,0
+pegcetacoplan_oph (SYFOVRE/IVT/GA),Strict route/indication/product stratum,802,PNH,0,0.0,0,0.0,0
+pegcetacoplan_oph (SYFOVRE/IVT/GA),Strict route/indication/product stratum,802,gMG,0,0.0,0,0.0,0
+pegcetacoplan_oph (SYFOVRE/IVT/GA),Strict route/indication/product stratum,802,C3G_ICMPGN,0,0.0,0,0.0,0
+pegcetacoplan_oph (SYFOVRE/IVT/GA),Strict route/indication/product stratum,802,IgAN,0,0.0,0,0.0,0
+pegcetacoplan_oph (SYFOVRE/IVT/GA),Strict route/indication/product stratum,802,aHUS_TMA,0,0.0,0,0.0,0
+pegcetacoplan_oph (SYFOVRE/IVT/GA),Strict route/indication/product stratum,802,NMOSD,0,0.0,0,0.0,0
+pegcetacoplan_oph (SYFOVRE/IVT/GA),Strict route/indication/product stratum,802,GA_AMD_Ophthalmic,512,63.84,516,64.34,4
+crovalimab (PIASKY),Complete FAERS cohort,121,PNH,105,86.78,110,90.91,5
+crovalimab (PIASKY),Complete FAERS cohort,121,gMG,0,0.0,0,0.0,0
+crovalimab (PIASKY),Complete FAERS cohort,121,C3G_ICMPGN,0,0.0,0,0.0,0
+crovalimab (PIASKY),Complete FAERS cohort,121,IgAN,0,0.0,0,0.0,0
+crovalimab (PIASKY),Complete FAERS cohort,121,aHUS_TMA,2,1.65,2,1.65,0
+crovalimab (PIASKY),Complete FAERS cohort,121,NMOSD,0,0.0,0,0.0,0
+crovalimab (PIASKY),Complete FAERS cohort,121,GA_AMD_Ophthalmic,0,0.0,0,0.0,0
+zilucoplan (ZILBRYSQ),Complete FAERS cohort,977,PNH,0,0.0,0,0.0,0
+zilucoplan (ZILBRYSQ),Complete FAERS cohort,977,gMG,845,86.49,860,88.02,15
+zilucoplan (ZILBRYSQ),Complete FAERS cohort,977,C3G_ICMPGN,0,0.0,0,0.0,0
+zilucoplan (ZILBRYSQ),Complete FAERS cohort,977,IgAN,0,0.0,0,0.0,0
+zilucoplan (ZILBRYSQ),Complete FAERS cohort,977,aHUS_TMA,0,0.0,0,0.0,0
+zilucoplan (ZILBRYSQ),Complete FAERS cohort,977,NMOSD,1,0.1,1,0.1,0
+zilucoplan (ZILBRYSQ),Complete FAERS cohort,977,GA_AMD_Ophthalmic,0,0.0,0,0.0,0
+"ravulizumab (ULTOMIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,PNH,141,14.1,144,14.4,3
+"ravulizumab (ULTOMIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,gMG,401,40.1,404,40.4,3
+"ravulizumab (ULTOMIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,C3G_ICMPGN,2,0.2,2,0.2,0
+"ravulizumab (ULTOMIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,IgAN,0,0.0,0,0.0,0
+"ravulizumab (ULTOMIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,aHUS_TMA,86,8.6,87,8.7,1
+"ravulizumab (ULTOMIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,NMOSD,9,0.9,9,0.9,0
+"ravulizumab (ULTOMIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,GA_AMD_Ophthalmic,0,0.0,0,0.0,0
+"eculizumab (SOLIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,PNH,85,8.5,86,8.6,1
+"eculizumab (SOLIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,gMG,284,28.4,288,28.8,4
+"eculizumab (SOLIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,C3G_ICMPGN,7,0.7,7,0.7,0
+"eculizumab (SOLIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,IgAN,0,0.0,0,0.0,0
+"eculizumab (SOLIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,aHUS_TMA,140,14.0,140,14.0,0
+"eculizumab (SOLIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,NMOSD,150,15.0,150,15.0,0
+"eculizumab (SOLIRIS, 2024–2026 sample)","Contemporary 2024–2026 sample (n=1,000)",1000,GA_AMD_Ophthalmic,0,0.0,0,0.0,0

@@ -1,0 +1,287 @@
+{
+  "iptacopan": {
+    "brand_name": "FABHALTA",
+    "generic_name": "IPTACOPAN",
+    "drug_class": "Proximal (Factor B)",
+    "route": "ORAL",
+    "source": "OpenFDA drug/label.json",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"FABHALTA\"&limit=5",
+    "set_id": "a76b5845-6e21-4d3b-ad07-cd8df1b60bee",
+    "effective_time": "20260716",
+    "dailymed_published_date": "",
+    "boxed_warning_chars": 2768,
+    "warnings_and_precautions_chars": 7324,
+    "drug_interactions_chars": 796,
+    "section_5_headings": [
+      "5.1 Serious Infections Caused by Encapsulated Bacteria FABHALTA, a complement inhibitor, increa",
+      "5.2 FABHALTA REMS FABHALTA is available only through a restricted program under a REMS called F",
+      "5.3 Monitoring of PNH Manifestations After FABHALTA Discontinuation In PNH patients, after disc",
+      "5.4 Hyperlipidemia FABHALTA may increase total cholesterol, LDL-cholesterol, and serum triglyce"
+    ],
+    "section_7_headings": [
+      "7.1 CYP2C8 Inducers Concomitant use of CYP2C8 inducers (e",
+      "7.2 Strong CYP2C8 Inhibitors Concomitant use of strong CYP2C8 inhibitors (e"
+    ],
+    "boxed_warning_full": "WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA FABHALTA, a complement inhibitor, increases the risk of serious infections, especially those caused by encapsulated bacteria, such as Streptococcus pneumoniae, Neisseria meningitidis, and Haemophilus influenzae type b [see Warnings and Precautions (5.1)] . Life-threatening and fatal infections with encapsulated bacteria have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early. Complete or update vaccination for encapsulated bacteria at least 2 weeks prior to the first dose of FABHALTA, unless the risks of delaying therapy with FABHALTA outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against encapsulated bacteria in patients receiving a complement inhibitor. See Warnings and Precautions (5.1) for additional guidance on the management of the risk of serious infections caused by encapsulated bacteria. Patients receiving FABHALTA are at increased risk for invasive disease caused by encapsulated bacteria, even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious infections and evaluate immediately if infection is suspected. Because of the risk of serious infections caused by encapsulated bacteria, FABHALTA is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called the FABHALTA REMS [see Warnings and Precautions (5.2)] . WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA See full prescribing information for complete boxed warning. FABHALTA increases the risk of serious and life-threatening infections caused by encapsulated bacteria, including Streptococcus pneumoniae, Neisseria meningitidis, and Haemophilus influenzae type b. Complete or update vaccination for encapsulated bacteria at least 2 weeks prior to the first dose of FABHALTA, unless the risks of delaying FABHALTA outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against encapsulated bacteria in patients receiving a complement inhibitor. ( 5.1 ) Patients receiving FABHALTA are at increased risk for invasive disease caused by encapsulated bacteria, even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious infections and evaluate immediately if infection is suspected. ( 5.1 ) FABHALTA is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called FABHALTA REMS. ( 5.2 )",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE FABHALTA is a complement factor B inhibitor, indicated for: the treatment of adults with paroxysmal nocturnal hemoglobinuria (PNH). ( 1.1 ) slowing kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) at risk of disease progression. ( 1.2 ) the treatment of adults with complement 3 glomerulopathy (C3G), to reduce proteinuria. ( 1.3 ) 1.1 Paroxysmal Nocturnal Hemoglobinuria FABHALTA is indicated for the treatment of adults with paroxysmal nocturnal hemoglobinuria (PNH). 1.2 Immunoglobulin A Nephropathy FABHALTA is indicated to slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) at risk of disease progression. 1.3 Complement 3 Glomerulopathy FABHALTA is indicated for the treatment of adults with complement 3 glomerulopathy (C3G), to reduce proteinuria.",
+    "drug_interactions_full": "7 DRUG INTERACTIONS CYP2C8 inducers (e.g., rifampin): May decrease iptacopan exposure. Monitor for loss of efficacy. ( 7.1 ) Strong CYP2C8 inhibitors (e.g., gemfibrozil): May increase iptacopan exposure. Coadministration not recommended. ( 7.2 ) 7.1 CYP2C8 Inducers Concomitant use of CYP2C8 inducers (e.g., rifampin) may decrease iptacopan exposure, which may result in loss of or reduced efficacy of FABHALTA. Monitor the clinical response and discontinue use of the CYP2C8 inducer if loss of efficacy of FABHALTA is evident. 7.2 Strong CYP2C8 Inhibitors Concomitant use of strong CYP2C8 inhibitors (e.g., gemfibrozil) may increase iptacopan exposure, which may result in an increased risk for adverse reactions with FABHALTA. Coadministration with a strong CYP2C8 inhibitor is not recommended.",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": true,
+      "monitoring_for_hemolysis_after_discontinuation": true,
+      "hyperlipidemia_dyslipidemia": true,
+      "liver_enzyme_elevations_hepatotoxicity": false,
+      "pancreatitis_and_pancreatic_conditions": false,
+      "type_iii_immune_complex_reactions": false,
+      "retinal_vasculitis_endophthalmitis": false
+    }
+  },
+  "danicopan": {
+    "brand_name": "VOYDEYA",
+    "generic_name": "DANICOPAN",
+    "drug_class": "Proximal (Factor D)",
+    "route": "ORAL",
+    "source": "OpenFDA drug/label.json",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"VOYDEYA\"&limit=5",
+    "set_id": "ab8d1cbd-a28b-4d49-82ab-5c7460719ac7",
+    "effective_time": "20260512",
+    "dailymed_published_date": "",
+    "boxed_warning_chars": 2782,
+    "warnings_and_precautions_chars": 7018,
+    "drug_interactions_chars": 1456,
+    "section_5_headings": [
+      "5.1 Serious Infections Caused by Encapsulated Bacteria VOYDEYA, a complement inhibitor, increas",
+      "5.2 VOYDEYA REMS VOYDEYA is available only through a restricted program under a REMS called VOY",
+      "5.3 Hepatic Enzyme Increases Hepatic enzyme elevations have been observed in patients treated w",
+      "5.4 Monitoring of PNH Manifestations After VOYDEYA Discontinuation After discontinuing treatmen",
+      "5.5 Hyperlipidemia VOYDEYA increases total cholesterol and LDL-cholesterol"
+    ],
+    "section_7_headings": [
+      "7.1 BCRP Substrates Danicopan is a Breast Cancer Resistance Protein (BCRP) inhibitor",
+      "7.2 P-gp Substrates Danicopan is an inhibitor of P-glycoprotein (P-gp)"
+    ],
+    "boxed_warning_full": "WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA VOYDEYA, a complement inhibitor, increases the risk of serious infections, especially those caused by encapsulated bacteria, such as Neisseria meningitidis , Streptococcus pneumoniae , and Haemophilus influenzae type B [ see Warnings and Precautions (5.1) ]. Life-threatening and fatal infections with encapsulated bacteria have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early. Complete or update vaccination for encapsulated bacteria specifically, Neisseria meningitidis and Streptococcus pneumoniae at least 2 weeks prior to the first dose of VOYDEYA, unless the risks of delaying therapy with VOYDEYA outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against encapsulated bacteria in patients receiving a complement inhibitor. See Warnings and Precautions (5.1) for additional guidance on the management of the risk of serious infections caused by encapsulated bacteria. Patients receiving VOYDEYA are at increased risk for invasive disease caused by encapsulated bacteria, even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious infections and evaluate immediately if infection is suspected. Because of the risk of serious infections caused by encapsulated bacteria, VOYDEYA is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called the VOYDEYA REMS [see Warnings and Precautions (5.2) ] . WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA See full prescribing information for complete boxed warning. VOYDEYA increases the risk of serious and life-threatening infections, caused by encapsulated bacteria, including Neisseria meningitidis , Streptococcus pneumoniae , and Haemophilus influenzae type B ( 5.1 ). Complete or update vaccination for encapsulated bacteria at least 2 weeks prior to the first dose of VOYDEYA, unless the risks of delaying VOYDEYA outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against encapsulated bacteria in patients receiving a complement inhibitor ( 5.1 ). Patients receiving VOYDEYA are at increased risk for invasive disease caused by encapsulated bacteria, even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious infections and evaluate immediately if infection is suspected ( 5.1 ). VOYDEYA is available only through a restricted program called VOYDEYA REMS ( 5.2 ).",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE VOYDEYA is indicated as add-on therapy to ravulizumab or eculizumab for the treatment of extravascular hemolysis (EVH) in adults with paroxysmal nocturnal hemoglobinuria (PNH). VOYDEYA is a complement factor D inhibitor indicated as add-on therapy to ravulizumab or eculizumab for the treatment of extravascular hemolysis (EVH) in adults with paroxysmal nocturnal hemoglobinuria (PNH) ( 1 ). Limitations of Use VOYDEYA has not been shown to be effective as monotherapy and should only be prescribed as an add-on to ravulizumab or eculizumab. Limitations of Use VOYDEYA has not been shown to be effective as monotherapy and should only be prescribed as an add-on to ravulizumab or eculizumab.",
+    "drug_interactions_full": "7 DRUG INTERACTIONS BCRP substrates: Monitor patients more frequently for adverse reactions and consider dose reduction of the BCRP substrate drug. For rosuvastatin, the dose should not exceed 10 mg once daily ( 7.1 ). P-gp substrates: Dose adjustment might be necessary for P-gp substrates where minimal concentration changes may lead to serious adverse reactions ( 7.2 ). 7.1 BCRP Substrates Danicopan is a Breast Cancer Resistance Protein (BCRP) inhibitor. Concomitant use of VOYDEYA with a BCRP substrate increases the plasma concentrations of the BCRP substrate [see Clinical Pharmacology (12.3) ] , which may increase the risk for adverse reactions associated with the BCRP substrate. If used together, monitor patients more frequently for adverse reactions associated with the BCRP substrate, and consider dose reduction of the BCRP substrate according to its prescribing information. Rosuvastatin Danicopan significantly increased rosuvastatin exposure. The dose of rosuvastatin should not exceed 10 mg once daily when concomitantly used with VOYDEYA [see Clinical Pharmacology (12.3) ] . 7.2 P-gp Substrates Danicopan is an inhibitor of P-glycoprotein (P-gp). Concomitant administration of VOYDEYA with a P-gp substrate may increase the plasma concentration of the P-gp substrate. Dose adjustment might be necessary for P-gp substrates where minimal concentration changes may lead to serious adverse reactions [see Clinical Pharmacology (12.3) ] .",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": true,
+      "monitoring_for_hemolysis_after_discontinuation": true,
+      "hyperlipidemia_dyslipidemia": true,
+      "liver_enzyme_elevations_hepatotoxicity": true,
+      "pancreatitis_and_pancreatic_conditions": false,
+      "type_iii_immune_complex_reactions": false,
+      "retinal_vasculitis_endophthalmitis": false
+    }
+  },
+  "pegcetacoplan_sys": {
+    "brand_name": "EMPAVELI",
+    "generic_name": "PEGCETACOPLAN",
+    "drug_class": "Proximal (C3/C3b)",
+    "route": "SUBCUTANEOUS",
+    "source": "OpenFDA drug/label.json",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"EMPAVELI\"&limit=5",
+    "set_id": "c23d89e9-b00b-4520-e053-2995a90a95af",
+    "effective_time": "20260821",
+    "dailymed_published_date": "",
+    "boxed_warning_chars": 2709,
+    "warnings_and_precautions_chars": 6194,
+    "drug_interactions_chars": 0,
+    "section_5_headings": [
+      "5.1 Serious Infections Caused by Encapsulated Bacteria EMPAVELI, a complement inhibitor, increa",
+      "5.2 EMPAVELI REMS EMPAVELI is available only through a restricted program under a REMS called E",
+      "5.3 Infusion-Related Reactions Systemic hypersensitivity reactions (e",
+      "5.4 Monitoring PNH Manifestations after Discontinuation of EMPAVELI After discontinuing treatme",
+      "5.5 Interference with Laboratory Tests There may be interference between silica reagents in coa"
+    ],
+    "section_7_headings": [],
+    "boxed_warning_full": "WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA EMPAVELI, a complement inhibitor, increases the risk of serious infections, especially those caused by encapsulated bacteria, such as Streptococcus pneumoniae , Neisseria meningitidis , and Haemophilus influenzae type B [see Warnings and Precautions (5.1) ] . Life-threatening and fatal infections with encapsulated bacteria have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early. Complete or update vaccination for encapsulated bacteria at least 2 weeks prior to the first dose of EMPAVELI, unless the risks of delaying therapy with EMPAVELI outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against encapsulated bacteria in patients receiving a complement inhibitor. See Warnings and Precautions (5.1) for additional guidance on the management of the risk of serious infections caused by encapsulated bacteria. Patients receiving EMPAVELI are at increased risk for invasive disease caused by encapsulated bacteria, even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious infections and evaluate immediately if infection is suspected. Because of the risk of serious infections caused by encapsulated bacteria, EMPAVELI is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called the EMPAVELI REMS [see Warnings and Precautions (5.2) ] . WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA See full prescribing information for complete boxed warning. EMPAVELI increases the risk of serious and life-threatening infections caused by encapsulated bacteria including Streptococcus pneumoniae , Neisseria meningitidis and Haemophilus influenzae type B. Complete or update vaccination for encapsulated bacteria at least 2 weeks prior to the first dose of EMPAVELI, unless the risks of delaying EMPAVELI outweigh the risks of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against encapsulated bacteria in patients receiving a complement inhibitor. ( 5.1 ) Patients receiving EMPAVELI are at increased risk for invasive disease caused by encapsulated bacteria, even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious infections and evaluate immediately if infection is suspected. ( 5.1 ) EMPAVELI is available only through a restricted program called EMPAVELI REMS.",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE EMPAVELI is a complement inhibitor indicated: for the treatment of adult patients with paroxysmal nocturnal hemoglobinuria (PNH). ( 1.1 ) for the treatment of adult and pediatric patients aged 12 years and older with C3 glomerulopathy (C3G) or primary immune-complex membranoproliferative glomerulonephritis (IC-MPGN), to reduce proteinuria and the loss of kidney function. ( 1.2 ) 1.1 Paroxysmal Nocturnal Hemoglobinuria EMPAVELI \u00ae is indicated for the treatment of adult patients with paroxysmal nocturnal hemoglobinuria (PNH). 1.2 C3 Glomerulopathy or Primary Immune-Complex Membranoproliferative Glomerulonephritis EMPAVELI \u00ae is indicated for the treatment of adult and pediatric patients aged 12 years and older with C3 glomerulopathy (C3G) or primary immune-complex membranoproliferative glomerulonephritis (IC-MPGN), to reduce proteinuria and the loss of kidney function.",
+    "drug_interactions_full": "",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": true,
+      "monitoring_for_hemolysis_after_discontinuation": true,
+      "hyperlipidemia_dyslipidemia": false,
+      "liver_enzyme_elevations_hepatotoxicity": false,
+      "pancreatitis_and_pancreatic_conditions": false,
+      "type_iii_immune_complex_reactions": false,
+      "retinal_vasculitis_endophthalmitis": false
+    }
+  },
+  "pegcetacoplan_oph": {
+    "brand_name": "SYFOVRE",
+    "generic_name": "PEGCETACOPLAN",
+    "drug_class": "Proximal (C3/C3b, Ophthalmic)",
+    "route": "INTRAVITREAL",
+    "source": "OpenFDA drug/label.json",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"SYFOVRE\"&limit=5",
+    "set_id": "b4434e61-9ec9-4e0e-bd60-45aaa0a87e64",
+    "effective_time": "20250916",
+    "dailymed_published_date": "",
+    "boxed_warning_chars": 0,
+    "warnings_and_precautions_chars": 2291,
+    "drug_interactions_chars": 0,
+    "section_5_headings": [
+      "5.1 Endophthalmitis and Retinal Detachments Intravitreal injections, including those with SYFOV",
+      "5.2 Retinal Vasculitis and/or Retinal Vascular Occlusion Retinal vasculitis and/or retinal vasc",
+      "5.3 Neovascular AMD In clinical trials, use of SYFOVRE was associated with increased rates of n",
+      "5.4 Intraocular Inflammation In clinical trials, use of SYFOVRE was associated with episodes of",
+      "5.5 Increased Intraocular Pressure Acute increase in IOP may occur within minutes of any intrav"
+    ],
+    "section_7_headings": [],
+    "boxed_warning_full": "",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE SYFOVRE is indicated for the treatment of geographic atrophy (GA) secondary to age-related macular degeneration (AMD). SYFOVRE is a complement inhibitor indicated for the treatment of geographic atrophy (GA) secondary to age-related macular degeneration (AMD). ( 1 )",
+    "drug_interactions_full": "",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": false,
+      "monitoring_for_hemolysis_after_discontinuation": false,
+      "hyperlipidemia_dyslipidemia": false,
+      "liver_enzyme_elevations_hepatotoxicity": false,
+      "pancreatitis_and_pancreatic_conditions": false,
+      "type_iii_immune_complex_reactions": false,
+      "retinal_vasculitis_endophthalmitis": true
+    }
+  },
+  "crovalimab": {
+    "brand_name": "PIASKY",
+    "generic_name": "CROVALIMAB",
+    "drug_class": "Terminal (C5 recycling mAb)",
+    "route": "SUBCUTANEOUS",
+    "source": "OpenFDA drug/label.json",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"PIASKY\"&limit=5",
+    "set_id": "2597efc2-a97b-487c-b500-a67fd282a73b",
+    "effective_time": "20251111",
+    "dailymed_published_date": "",
+    "boxed_warning_chars": 2396,
+    "warnings_and_precautions_chars": 9995,
+    "drug_interactions_chars": 601,
+    "section_5_headings": [
+      "5.1 Serious Meningococcal Infection PIASKY, a complement inhibitor, increases a patient's susce",
+      "5.2 PIASKY REMS PIASKY is available only through a restricted program under a REMS called PIASK",
+      "5.3 Type III Hypersensitivity Reactions Related to Drug-Target-Drug Complexes Patients who are",
+      "5.4 Other Infections Due to its mechanism of action, PIASKY may increase susceptibility to infe",
+      "5.5 Infusion- and Injection-Related Reactions Administration of PIASKY may cause infusion-relat",
+      "5.6 Monitoring PNH Manifestations after Discontinuation of PIASKY In case of PIASKY discontinua"
+    ],
+    "section_7_headings": [],
+    "boxed_warning_full": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS PIASKY, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early. Complete or update vaccination for meningococcal bacteria (for serogroups A, C, W, Y, and B) at least 2 weeks prior to the first dose of PIASKY, unless the risks of delaying therapy with PIASKY outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for meningococcal vaccination in patients receiving a complement inhibitor. See Warnings and Precautions (5.1) for additional guidance on the management of the risk of serious infections caused by meningococcal bacteria. Patients receiving PIASKY are at increased risk for invasive disease caused by N. meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs of serious meningococcal infections and evaluate immediately if infection is suspected. Because of the risk of serious meningococcal infections, PIASKY is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called PIASKY REMS [see Warnings and Precautions (5.2) ] . WARNING: SERIOUS MENINGOCOCCAL INFECTIONS See full prescribing information for complete boxed warning. PIASKY increases the risk of serious and life-threatening infections caused by Neisseria meningitidis . Complete or update meningococcal vaccination at least 2 weeks prior to the first dose of PIASKY, unless the risks of delaying PIASKY outweigh the risks of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for meningococcal vaccination in patients receiving a complement inhibitor ( 5.1 ). Patients receiving PIASKY are at increased risk for invasive disease caused by N. meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs of meningococcal infections and evaluate immediately if infection is suspected ( 5.1 ). PIASKY is available only through a restricted program called the PIASKY REMS ( 5.2 )",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE PIASKY is indicated for the treatment of adult and pediatric patients 13 years and older with paroxysmal nocturnal hemoglobinuria (PNH) and body weight of at least 40 kg. PIASKY is a complement C5 inhibitor indicated for the treatment of adult and pediatric patients 13 years and older with paroxysmal nocturnal hemoglobinuria (PNH) and body weight of at least 40 kg ( 1 )",
+    "drug_interactions_full": "7. DRUG INTERACTIONS PIASKY binds different epitopes on C5 compared to eculizumab and ravulizumab, which can lead to the formation of DTDCs when patients switch between PIASKY and either eculizumab or ravulizumab. These DTDCs comprise one or more units of C5 bound to both PIASKY and to eculizumab or ravulizumab. These DTDCs are expected to be cleared within approximately 8 weeks (in the case of eculizumab) or longer (in the case of ravulizumab) and can result in Type III hypersensitivity reactions [see Warnings and Precautions (5.3) , Adverse Reactions (6.1) and Clinical Pharmacology (12.3) ] .",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": true,
+      "monitoring_for_hemolysis_after_discontinuation": true,
+      "hyperlipidemia_dyslipidemia": false,
+      "liver_enzyme_elevations_hepatotoxicity": false,
+      "pancreatitis_and_pancreatic_conditions": false,
+      "type_iii_immune_complex_reactions": true,
+      "retinal_vasculitis_endophthalmitis": false
+    }
+  },
+  "ravulizumab": {
+    "brand_name": "ULTOMIRIS",
+    "generic_name": "RAVULIZUMAB",
+    "drug_class": "Terminal (C5 long-acting mAb)",
+    "route": "INTRAVENOUS",
+    "source": "OpenFDA drug/label.json",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"ULTOMIRIS\"&limit=5",
+    "set_id": "a9a590d9-0217-43c7-908d-e62a71279791",
+    "effective_time": "20261029",
+    "dailymed_published_date": "",
+    "boxed_warning_chars": 2504,
+    "warnings_and_precautions_chars": 8660,
+    "drug_interactions_chars": 824,
+    "section_5_headings": [
+      "5.1 Serious Meningococcal Infections ULTOMIRIS, a complement inhibitor, increases a patient's s",
+      "5.2 ULTOMIRIS and SOLIRIS REMS ULTOMIRIS is available only through a restricted program under a",
+      "5.3 Other Infections Serious infections with Neisseria species (other than Neisseria meningitid",
+      "5.4 Monitoring Disease Manifestations after ULTOMIRIS Discontinuation Treatment Discontinuation",
+      "5.5 Thromboembolic Event Management The effect of withdrawal of anticoagulant therapy during UL",
+      "5.6 Infusion-Related Reactions Administration of ULTOMIRIS may result in systemic infusion-rela"
+    ],
+    "section_7_headings": [
+      "7.1 Plasma Exchange, Plasmapheresis, and Intravenous Immunoglobulins Concomitant use of ULTOMIR",
+      "7.2 Neonatal Fc Receptor Blockers Concomitant use of ULTOMIRIS with neonatal Fc receptor (FcRn)"
+    ],
+    "boxed_warning_full": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS ULTOMIRIS, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early . Complete or update vaccination for meningococcal bacteria (for serogroups A, C, W, Y, and B) at least 2 weeks prior to the first dose of ULTOMIRIS, unless the risks of delaying therapy with ULTOMIRIS outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against meningococcal bacteria in patients receiving a complement inhibitor. See Warnings and Precautions (5.1) for additional guidance on the management of the risk of serious infections caused by meningococcal bacteria. Patients receiving ULTOMIRIS are at increased risk for invasive disease caused by Neisseria meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious meningococcal infections and evaluate immediately if infection is suspected. Because of the risk of serious meningococcal infections, ULTOMIRIS is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called ULTOMIRIS and SOLIRIS REMS [see Warnings and Precautions (5.2) ]. WARNING: SERIOUS MENINGOCOCCAL INFECTIONS See full prescribing information for complete boxed warning. ULTOMIRIS increases the risk of serious and life-threatening infections caused by Neisseria meningitidis . Complete or update meningococcal vaccination at least 2 weeks prior to the first dose of ULTOMIRIS, unless the risks of delaying ULTOMIRIS outweigh the risks of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for meningococcal vaccination in patients receiving a complement inhibitor. ( 5.1 ) Patients receiving ULTOMIRIS are at increased risk for invasive disease caused by N. meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of meningococcal infections and evaluate immediately if infection is suspected. ( 5.1 ) ULTOMIRIS is available only through a restricted program called ULTOMIRIS and SOLIRIS REMS. ( 5.2 )",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE ULTOMIRIS is a complement inhibitor indicated for: the treatment of adult and pediatric patients one month of age and older with paroxysmal nocturnal hemoglobinuria (PNH). ( 1.1 ) the treatment of adult and pediatric patients one month of age and older with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy (TMA). ( 1.2 ) Limitations of Use: ULTOMIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). the treatment of adult patients with generalized myasthenia gravis (gMG) who are anti-acetylcholine receptor (AChR) antibody-positive. ( 1.3 ) the treatment of adult patients with neuromyelitis optica spectrum disorder (NMOSD) who are anti-aquaporin-4 (AQP4) antibody-positive. ( 1.4 ) to reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression ( 1.5 ). This indication is approved under accelerated approval based on reduction of proteinuria. It has not been established whether ULTOMIRIS slows kidney function decline in patients with IgAN. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory clinical trial. 1.1 Paroxysmal Nocturnal Hemoglobinuria ULTOMIRIS is indicated for the treatment of adult and pediatric patients one month of age and older with paroxysmal nocturnal hemoglobinuria (PNH). 1.2 Atypical Hemolytic Uremic Syndrome ULTOMIRIS is indicated for the treatment of adult and pediatric patients one month of age and older with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy (TMA). Limitations of Use: ULTOMIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). 1.3 Generalized Myasthenia Gravis ULTOMIRIS is indicated for the treatment of adult patients with generalized myasthenia gravis (gMG) who are anti-acetylcholine receptor (AChR) antibody-positive. 1.4 Neuromyelitis Optica Spectrum Disorder ULTOMIRIS is indicated for the treatment of adult patients with neuromyelitis optica spectrum disorder (NMOSD) who are anti-aquaporin-4 (AQP4) antibody-positive. 1.5 Immunoglobulin A Nephropathy ULTOMIRIS is indicated to reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk for disease progression. This indication is approved under accelerated approval based on reduction of proteinuria. It has not been established whether ULTOMIRIS slows kidney function decline in patients with IgAN. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory clinical trial.",
+    "drug_interactions_full": "7 DRUG INTERACTIONS Plasma Exchange, Plasmapheresis, or Intravenous Immunoglobulins: concomitant use requires supplemental dose of ULTOMIRIS. ( 7.1 ) Neonatal Fc Receptor Blockers (FcRn): Closely monitor for reduced effectiveness of ULTOMIRIS. ( 7.2 ) 7.1 Plasma Exchange, Plasmapheresis, and Intravenous Immunoglobulins Concomitant use of ULTOMIRIS with plasma exchange (PE), plasmapheresis (PP), or intravenous immunoglobulin (IVIg) treatment can reduce serum ravulizumab concentrations and requires a supplemental dose of ULTOMIRIS [see Dosage and Administration (2.5) ]. 7.2 Neonatal Fc Receptor Blockers Concomitant use of ULTOMIRIS with neonatal Fc receptor (FcRn) blockers (e.g., efgartigimod) may lower systemic exposures and reduce effectiveness of ULTOMIRIS. Closely monitor for reduced effectiveness of ULTOMIRIS.",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": true,
+      "monitoring_for_hemolysis_after_discontinuation": true,
+      "hyperlipidemia_dyslipidemia": false,
+      "liver_enzyme_elevations_hepatotoxicity": false,
+      "pancreatitis_and_pancreatic_conditions": false,
+      "type_iii_immune_complex_reactions": false,
+      "retinal_vasculitis_endophthalmitis": false
+    }
+  },
+  "eculizumab": {
+    "brand_name": "SOLIRIS",
+    "generic_name": "ECULIZUMAB",
+    "drug_class": "Terminal (C5 mAb)",
+    "route": "INTRAVENOUS",
+    "source": "OpenFDA drug/label.json",
+    "source_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"SOLIRIS\"&limit=5",
+    "set_id": "ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722",
+    "effective_time": "20260708",
+    "dailymed_published_date": "",
+    "boxed_warning_chars": 2487,
+    "warnings_and_precautions_chars": 7671,
+    "drug_interactions_chars": 611,
+    "section_5_headings": [
+      "5.1 Serious Meningococcal Infections SOLIRIS, a complement inhibitor, increases a patient's sus",
+      "5.2 ULTOMIRIS and SOLIRIS REMS SOLIRIS is available only through a restricted program under a R",
+      "5.3 Other Infections Serious infections with Neisseria species (other than Neisseria meningitid",
+      "5.4 Monitoring Disease Manifestations after SOLIRIS Discontinuation Treatment Discontinuation f",
+      "5.5 Thrombosis Prevention and Management The effect of withdrawal of anticoagulant therapy duri",
+      "5.6 Infusion-Related Reactions Administration of SOLIRIS may result in infusion-related reactio"
+    ],
+    "section_7_headings": [
+      "7.1 Plasmapheresis, Plasma Exchange, Fresh Frozen Plasma Infusion or IVIg Concomitant use of SO",
+      "7.2 Neonatal Fc Receptor Blockers Concomitant use of SOLIRIS with neonatal Fc receptor (FcRn) b"
+    ],
+    "boxed_warning_full": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS SOLIRIS, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early. Complete or update vaccination for meningococcal bacteria (for serogroups A, C, W, Y, and B) at least 2 weeks prior to the first dose of SOLIRIS, unless the risks of delaying therapy with SOLIRIS outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccinations against meningococcal bacteria in patients receiving a complement inhibitor. See Warnings and Precautions (5.1) for additional guidance on the management of the risk of serious infections caused by meningococcal bacteria. Patients receiving SOLIRIS are at increased risk for invasive disease caused by Neisseria meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious meningococcal infections and evaluate immediately if infection is suspected. Because of the risk of serious meningococcal infections, SOLIRIS is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called ULTOMIRIS and SOLIRIS REMS [see Warnings and Precautions (5.2) ] . WARNING: SERIOUS MENINGOCOCCAL INFECTIONS See full prescribing information for complete boxed warning SOLIRIS increases the risk of serious and life-threatening infections caused by Neisseria meningitidis . Complete or update meningococcal vaccination at least 2 weeks prior to the first dose of SOLIRIS, unless the risks of delaying SOLIRIS outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for meningococcal vaccination in patients receiving a complement inhibitor. ( 5.1 ) Patients receiving SOLIRIS are at increased risk for invasive disease caused by N. meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of meningococcal infections, and evaluate immediately if infection is suspected. ( 5.1 ) SOLIRIS is available only through a restricted program called the ULTOMIRIS and SOLIRIS REMS. ( 5.2 )",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE SOLIRIS is a complement inhibitor indicated for: the treatment of patients with paroxysmal nocturnal hemoglobinuria (PNH) to reduce hemolysis. ( 1.1 ) the treatment of patients with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy. ( 1.2 ) Limitation of Use SOLIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). the treatment of generalized myasthenia gravis (gMG) in adult and pediatric patients six years of age and older who are anti-acetylcholine receptor (AChR) antibody positive. ( 1.3 ) the treatment of neuromyelitis optica spectrum disorder (NMOSD) in adult patients who are anti-aquaporin-4 (AQP4) antibody positive. ( 1.4 ) 1.1 Paroxysmal Nocturnal Hemoglobinuria (PNH) SOLIRIS is indicated for the treatment of patients with paroxysmal nocturnal hemoglobinuria (PNH) to reduce hemolysis. 1.2 Atypical Hemolytic Uremic Syndrome (aHUS) SOLIRIS is indicated for the treatment of patients with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy. Limitation of Use SOLIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). 1.3 Generalized Myasthenia Gravis (gMG) SOLIRIS is indicated for the treatment of generalized myasthenia gravis (gMG) in adult and pediatric patients six years of age and older who are anti-acetylcholine receptor (AChR) antibody positive. 1.4 Neuromyelitis Optica Spectrum Disorder (NMOSD) SOLIRIS is indicated for the treatment of neuromyelitis optica spectrum disorder (NMOSD) in adult patients who are anti-aquaporin-4 (AQP4) antibody positive.",
+    "drug_interactions_full": "7 DRUG INTERACTIONS 7.1 Plasmapheresis, Plasma Exchange, Fresh Frozen Plasma Infusion or IVIg Concomitant use of SOLIRIS with plasma exchange (PE), plasmapheresis (PP) , fresh frozen plasma infusion (PE/PI), or in patients with gMG on concomitant IVIg treatment can reduce serum eculizumab concentrations and requires a supplemental dose of SOLIRIS [see Dosage and Administration (2.5) ]. 7.2 Neonatal Fc Receptor Blockers Concomitant use of SOLIRIS with neonatal Fc receptor (FcRn) blockers may lower systemic exposures and reduce effectiveness of SOLIRIS. Closely monitor for reduced effectiveness of SOLIRIS.",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": true,
+      "monitoring_for_hemolysis_after_discontinuation": true,
+      "hyperlipidemia_dyslipidemia": false,
+      "liver_enzyme_elevations_hepatotoxicity": false,
+      "pancreatitis_and_pancreatic_conditions": false,
+      "type_iii_immune_complex_reactions": false,
+      "retinal_vasculitis_endophthalmitis": false
+    }
+  },
+  "zilucoplan": {
+    "brand_name": "ZILBRYSQ",
+    "generic_name": "ZILUCOPLAN",
+    "drug_class": "Terminal (C5 macrocyclic peptide)",
+    "route": "Subcutaneous",
+    "source": "DailyMed SPL XML v2 (OpenFDA brand_name NOT_FOUND; set_id verified in OpenFDA)",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/9f1d53d6-e495-4a3a-8bb9-680a15d25034.xml",
+    "set_id": "9f1d53d6-e495-4a3a-8bb9-680a15d25034",
+    "effective_time": "20260203",
+    "dailymed_published_date": "Feb 05, 2026",
+    "boxed_warning_chars": 2461,
+    "warnings_and_precautions_chars": 6587,
+    "drug_interactions_chars": 0,
+    "section_5_headings": [
+      "5.1 Serious Meningococcal Infections ZILBRYSQ, a complement inhibitor, increases a patient's su",
+      "5.2 ZILBRYSQ REMS ZILBRYSQ is available only through a restricted program under a REMS called Z",
+      "5.3 Other Infections Serious infections with Neisseria species (other than Neisseria meningitid",
+      "5.4 Pancreatitis and Other Pancreatic Conditions Pancreatitis and pancreatic cysts have been re"
+    ],
+    "section_7_headings": [],
+    "boxed_warning_full": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS ZILBRYSQ, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early. Complete or update vaccination for meningococcal bacteria (for serogroups A, C, W, Y, and B) at least 2 weeks prior to the first dose of ZILBRYSQ, unless the risks of delaying therapy outweigh the risk of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for vaccination against meningococcal bacteria in patients receiving a complement inhibitor. See Warnings and Precautions (5.1) for additional guidance on the management of the risk of serious infections caused by meningococcal bacteria. Patients receiving ZILBRYSQ are at increased risk for invasive disease caused by Neisseria meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of serious meningococcal infections and evaluate immediately if infection is suspected. Because of the risk of serious meningococcal infections, ZILBRYSQ is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called ZILBRYSQ REMS [see Warnings and Precautions (5.2) ] . WARNING: SERIOUS MENINGOCOCCAL INFECTIONS See full prescribing information for complete boxed warning. ZILBRYSQ increases the risk of serious and life-threatening infections caused by Neisseria meningitidis . ( 5.1 ) Complete or update meningococcal vaccination at least 2 weeks prior to the first dose of ZILBRYSQ, unless the risks of delaying ZILBRYSQ outweigh the risks of developing a serious infection. Comply with the most current Advisory Committee on Immunization Practices (ACIP) recommendations for meningococcal vaccination in patients receiving a complement inhibitor. ( 5.1 ) Patients receiving ZILBRYSQ are at increased risk for invasive disease caused by N. meningitidis , even if they develop antibodies following vaccination. Monitor patients for early signs and symptoms of meningococcal infections and evaluate immediately if infection is suspected. ( 5.1 ) ZILBRYSQ is available only through a restricted program called ZILBRYSQ REMS. ( 5.2 )",
+    "indications_and_usage_full": "1 INDICATIONS AND USAGE ZILBRYSQ is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ZILBRYSQ is a complement inhibitor indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ( 1 )",
+    "drug_interactions_full": "",
+    "warnings_key_flags": {
+      "boxed_warning_encapsulated_or_meningococcal": true,
+      "monitoring_for_hemolysis_after_discontinuation": false,
+      "hyperlipidemia_dyslipidemia": false,
+      "liver_enzyme_elevations_hepatotoxicity": false,
+      "pancreatitis_and_pancreatic_conditions": true,
+      "type_iii_immune_complex_reactions": false,
+      "retinal_vasculitis_endophthalmitis": false
+    }
+  }
+}

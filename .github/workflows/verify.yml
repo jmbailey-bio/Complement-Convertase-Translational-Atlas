@@ -53,7 +53,7 @@ jobs:
 
           pdfs = list(root.glob("*Preprint*.pdf"))
           mds = list(root.glob("*Preprint*.md"))
-          csvs = list(root.glob("*.csv"))
+          csvs = [p for p in files if p.suffix == ".csv"]
           if not pdfs:
               errors.append("Missing *Preprint*.pdf deliverable")
           if not mds:

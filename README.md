@@ -1,5 +1,7 @@
 # Complement Convertase Translational Atlas
 
+Not yet passed internal AI review.
+
 **Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (`9TE1`/`9TE7`/`11MG`/`9U62`), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design**
 
 **Author:** Jacob M. Bailey (`Independent Researcher`, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
